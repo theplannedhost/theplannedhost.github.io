@@ -65,13 +65,12 @@ img,video{max-width:100%}
   {
    "@type": "Product",
    "name": "The Planned Feast: Easter Edition",
-   "brand": {
-    "@id": "https://theplannedhost.com/#org"
-   },
+   "brand": {"@type": "Brand", "name": "The Planned Host"},
    "description": "A complete Easter dinner kit for home hosts: a menu for one oven and a cooktop, sized for 8, 12 or 16 guests, with every recipe, a 3-day prep schedule, grocery lists by store section, a day-of checklist with a kids' job, drink pairings, gluten-free and dairy-free swaps, a personalizable invitation and menu card, and a dinner playlist. Emailed by February 26, 2027.",
    "image": "https://theplannedhost.com/img/og-v2.png",
    "offers": {
     "@type": "Offer",
+    "shippingDetails":{"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "USD"}, "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "US"}, "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 2, "unitCode": "DAY"}, "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}},"hasMerchantReturnPolicy":{"@type": "MerchantReturnPolicy", "applicableCountry": "US", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 14, "returnFees": "https://schema.org/FreeReturn", "refundType": "https://schema.org/FullRefund", "merchantReturnLink": "https://theplannedhost.com/refunds/"},
     "price": "29.00",
     "priceCurrency": "USD",
     "availability": "https://schema.org/PreOrder",
